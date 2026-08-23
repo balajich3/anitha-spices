@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #2C1810;
+    background-color: #FFFDF9;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-brand {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-serif-luxury {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-heading {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+/* Custom spice scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FDF6EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #D97706;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B45309;
+}
+
+/* Professional Clean Nav Link - Strictly Single Line */
+.nav-link-pro {
+  font-family: 'Playfair Display', serif;
+  color: #2C1810;
+  font-weight: 700;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+  padding: 0.25rem 0.15rem;
+  position: relative;
+  transition: color 0.25s ease;
+  display: inline-block;
+}
+
+.nav-link-pro::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 2.5px;
+  background: linear-gradient(90deg, #800020 0%, #D97706 100%);
+  border-radius: 2px;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link-pro:hover {
+  color: #800020;
+}
+
+.nav-link-pro:hover::after {
+  width: 100%;
+}
+
+/* Premium Button Styles - Square Shaped */
+.btn-whatsapp-premium {
+  background: linear-gradient(135deg, #059669 0%, #10B981 50%, #047857 100%);
+  color: #FFFFFF;
+  font-weight: 800;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  border-radius: 0.375rem;
+  box-shadow: 0 8px 24px -4px rgba(16, 185, 129, 0.45);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-whatsapp-premium:hover {
+  box-shadow: 0 12px 28px -2px rgba(16, 185, 129, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-whatsapp-premium:active {
+  transform: translateY(0);
+}
+
+.btn-gold-premium {
+  background: linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #B45309 100%);
+  color: #FFFFFF;
+  font-weight: 800;
+  border: 1px solid rgba(251, 191, 36, 0.5);
+  border-radius: 0.375rem;
+  box-shadow: 0 8px 24px -4px rgba(217, 119, 6, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-gold-premium:hover {
+  box-shadow: 0 12px 28px -2px rgba(217, 119, 6, 0.55);
+  transform: translateY(-2px);
+}
+
+.btn-crimson-premium {
+  background: linear-gradient(135deg, #7F1D1D 0%, #9B1B1B 50%, #6B1515 100%);
+  color: #FFFDF9;
+  font-weight: 800;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 0.375rem;
+  box-shadow: 0 8px 24px -4px rgba(155, 27, 27, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-crimson-premium:hover {
+  box-shadow: 0 12px 28px -2px rgba(155, 27, 27, 0.55);
+  transform: translateY(-2px);
+}
+
+.btn-secondary-amber {
+  background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+  color: #78350F;
+  font-weight: 800;
+  border: 1.5px solid #FDE68A;
+  border-radius: 0.375rem;
+  box-shadow: 0 4px 12px -2px rgba(217, 119, 6, 0.15);
+  transition: all 0.25s ease;
+}
+
+.btn-secondary-amber:hover {
+  background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+  border-color: #F59E0B;
+  transform: translateY(-1px);
+}
+
+/* Glassmorphism & Spice glow utilities */
+.glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(217, 119, 6, 0.2);
+}
+
+.glass-card-dark {
+  background: rgba(26, 15, 10, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-shimmer-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-20deg);
+  animation: shimmer 3s infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
