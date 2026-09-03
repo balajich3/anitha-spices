@@ -155,8 +155,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Top Rated",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 300 },
-      { label: "100 g", shortLabel: "100g", price: 35 },
+      { label: "1 kg", shortLabel: "1kg", price: 350 },
+      { label: "100 g", shortLabel: "100g", price: 40 },
     ],
     defaultWeightIndex: 1,
     benefits: ["Whole Spice Blend", "Intense Royal Aroma", "Zero Preservatives"],
@@ -173,8 +173,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Popular",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 300 },
-      { label: "100 g", shortLabel: "100g", price: 35 },
+      { label: "1 kg", shortLabel: "1kg", price: 350 },
+      { label: "100 g", shortLabel: "100g", price: 40 },
     ],
     defaultWeightIndex: 1,
     benefits: ["Stone-Ground Taste", "Enhances Gravy Thickness", "Pure Natural Herbs"],
@@ -227,7 +227,7 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Custom Order",
     isPopular: false,
     weights: [
-      { label: "100 g", shortLabel: "100g", price: 35 },
+      { label: "100 g", shortLabel: "100g", price: 40 },
     ],
     defaultWeightIndex: 0,
     benefits: ["Made to Order Freshness", "Customizable Spice Levels", "100% Homemade Quality"],

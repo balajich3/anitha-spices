@@ -30,7 +30,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreProducts }) => {
             {/* Top Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-md bg-gradient-to-r from-amber-500/20 via-red-500/15 to-amber-500/20 border border-amber-500/40 text-amber-950 text-xs sm:text-sm font-extrabold shadow-sm font-heading">
               <Sparkles className="w-4 h-4 text-amber-600 animate-pulse" />
-              <span>Authentic Homemade Taste from Anakapalle, AP</span>
+              <span>QUALITY YOU TRUST FLAVOUR YOU LOVE</span>
             </div>
 
             {/* Main Editorial Headline matching reference typography */}
