@@ -29,7 +29,7 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Best Seller",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 300 },
+      { label: "1 kg", shortLabel: "1kg", price: 299 },
       { label: "1/4 kg (250g)", shortLabel: "250g", price: 80 },
     ],
     defaultWeightIndex: 0,
@@ -47,8 +47,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Customer Favorite",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 450 },
-      { label: "1/4 kg (250g)", shortLabel: "250g", price: 125 },
+      { label: "1 kg", shortLabel: "1kg", price: 499 },
+      { label: "1/4 kg (250g)", shortLabel: "250g", price: 140 },
     ],
     defaultWeightIndex: 0,
     benefits: ["100% Pure Red Chillies", "Rich Red Color & Spice", "No Artificial Dye"],
@@ -65,8 +65,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Regional Favorite",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 450 },
-      { label: "1/4 kg (250g)", shortLabel: "250g", price: 125 },
+      { label: "1 kg", shortLabel: "1kg", price: 499 },
+      { label: "1/4 kg (250g)", shortLabel: "250g", price: 140 },
     ],
     defaultWeightIndex: 0,
     benefits: ["Authentic Uttarandhra Recipe", "Infused with Roasted Garlic & Spices", "Rich Red Curry Color"],
@@ -83,8 +83,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Healthy Choice",
     isPopular: true,
     weights: [
-      { label: "1/4 kg (250g)", shortLabel: "250g", price: 120 },
-      { label: "1 kg", shortLabel: "1kg", price: 450 },
+      { label: "1/4 kg (250g)", shortLabel: "250g", price: 160 },
+      { label: "1 kg", shortLabel: "1kg", price: 599 },
     ],
     defaultWeightIndex: 0,
     benefits: ["Rich in Iron & Fiber", "Promotes Hair & Eye Health", "100% Homemade Taste"],
@@ -101,8 +101,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Superfood",
     isPopular: true,
     weights: [
-      { label: "1/4 kg (250g)", shortLabel: "250g", price: 120 },
-      { label: "1 kg", shortLabel: "1kg", price: 450 },
+      { label: "1/4 kg (250g)", shortLabel: "250g", price: 220 },
+      { label: "1 kg", shortLabel: "1kg", price: 799 },
     ],
     defaultWeightIndex: 0,
     benefits: ["Packed with Vitamins & Antioxidants", "Supports Immunity & Energy", "Natural Herbal Goodness"],
@@ -120,7 +120,7 @@ export const SPICES_DATA: SpiceItem[] = [
     isPopular: true,
     weights: [
       { label: "1/4 kg (250g)", shortLabel: "250g", price: 150 },
-      { label: "1 kg", shortLabel: "1kg", price: 550 },
+      { label: "1 kg", shortLabel: "1kg", price: 549 },
     ],
     defaultWeightIndex: 0,
     benefits: ["High Protein Lentil Mix", "Traditional Stone Roasted", "No Added Preservatives"],
@@ -155,7 +155,7 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Top Rated",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 350 },
+      { label: "1 kg", shortLabel: "1kg", price: 349 },
       { label: "100 g", shortLabel: "100g", price: 40 },
     ],
     defaultWeightIndex: 1,
@@ -173,7 +173,7 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Popular",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 350 },
+      { label: "1 kg", shortLabel: "1kg", price: 349 },
       { label: "100 g", shortLabel: "100g", price: 40 },
     ],
     defaultWeightIndex: 1,
@@ -191,8 +191,8 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Daily Essential",
     isPopular: false,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 200 },
-      { label: "100 g", shortLabel: "100g", price: 25 },
+      { label: "1 kg", shortLabel: "1kg", price: 299 },
+      { label: "100 g", shortLabel: "100g", price: 35 },
     ],
     defaultWeightIndex: 1,
     benefits: ["Slow-Roasted Ingredients", "Authentic Village Flavour", "Rich Nutrient Blend"],
@@ -209,7 +209,7 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Sacred & Pure",
     isPopular: true,
     weights: [
-      { label: "1 kg", shortLabel: "1kg", price: 350 },
+      { label: "1 kg", shortLabel: "1kg", price: 349 },
       { label: "1/4 kg (250g)", shortLabel: "250g", price: 90 },
     ],
     defaultWeightIndex: 0,
@@ -227,6 +227,7 @@ export const SPICES_DATA: SpiceItem[] = [
     badge: "Custom Order",
     isPopular: false,
     weights: [
+      { label: "1 kg", shortLabel: "1kg", price: 349 },
       { label: "100 g", shortLabel: "100g", price: 40 },
     ],
     defaultWeightIndex: 0,
